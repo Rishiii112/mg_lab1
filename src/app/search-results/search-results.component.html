@@ -1,0 +1,12 @@
+<div class="results">
+    <h3>Search Results</h3>
+    <div *ngIf="results.length === 0">No results found.</div>
+    
+    <div *ngFor="let item of results">
+      <a [href]="item.url" target="_blank">{{ item.title }}</a>
+      <p>{{ item.description }}</p>
+    </div>
+  
+    <p *ngIf="results.length > 0">Total results: {{ results.length }}</p>
+  </div>
+  
